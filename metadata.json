@@ -1,0 +1,6 @@
+{
+  "name": "NITHINVERSE — My AI Memory Universe",
+  "description": "An interactive 3D cosmic personal universe showcasing Nithin's identity, AI explorations, engineering projects, technical journey, and future ambitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
